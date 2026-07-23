@@ -60,6 +60,9 @@ const sidebars = {
         "user-guide/settings",
         "user-guide/users",
         "user-guide/collections",
+        "user-guide/tags",
+        "user-guide/totp",
+        "user-guide/roles",
         "user-guide/faq"
       ]
     },
