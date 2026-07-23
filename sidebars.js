@@ -63,6 +63,7 @@ const sidebars = {
         "user-guide/tags",
         "user-guide/totp",
         "user-guide/roles",
+        "user-guide/custom-routes",
         "user-guide/faq"
       ]
     },
