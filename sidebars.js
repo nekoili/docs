@@ -82,6 +82,9 @@ const sidebars = {
         "plugins/plugin-openlist"
       ]
     },
+    "development-guide",
+    "testing-guide",
+    "plugin-development-guide",
     "about"
   ],
   
