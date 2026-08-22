@@ -65,6 +65,21 @@ const sidebars = {
     },
     {
       "type": "category",
+      "label": "developer-guide",
+      "link": {
+        "type": "generated-index"
+      },
+      "collapsed": false,
+      "items": [
+        "developer-guide/requirements",
+        "developer-guide/architecture",
+        "developer-guide/detailed-design",
+        "developer-guide/data-model",
+        "developer-guide/contribution-guide"
+      ]
+    },
+    {
+      "type": "category",
       "label": "plugins",
       "link": {
         "type": "generated-index"
